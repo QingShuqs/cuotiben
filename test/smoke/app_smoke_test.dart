@@ -171,7 +171,7 @@ void main() {
       ));
       await tester.pumpAndSettle();
 
-      expect(find.text('AI错题本'), findsOneWidget);
+      expect(find.text('AI 错题本'), findsOneWidget);
       expect(find.text('拍照录题'), findsOneWidget);
       expect(find.text('跳过'), findsOneWidget);
       expect(find.text('下一步'), findsOneWidget);
