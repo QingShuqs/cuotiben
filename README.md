@@ -3,14 +3,14 @@
 一款面向学生的智能错题管理应用，把拍题、解析、保存、追问和练习串成完整学习闭环。
 
 <p align="center">
-  <a href="https://github.com/QingShuqs/ai-wrong-notebook/actions/workflows/ci.yml">
-    <img src="https://github.com/QingShuqs/ai-wrong-notebook/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI status" />
+  <a href="https://github.com/QingShuqs/cuotiben/actions/workflows/ci.yml">
+    <img src="https://github.com/QingShuqs/cuotiben/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI status" />
   </a>
-  <a href="https://github.com/QingShuqs/ai-wrong-notebook/actions/workflows/release.yml">
-    <img src="https://github.com/QingShuqs/ai-wrong-notebook/actions/workflows/release.yml/badge.svg" alt="Release status" />
+  <a href="https://github.com/QingShuqs/cuotiben/actions/workflows/release.yml">
+    <img src="https://github.com/QingShuqs/cuotiben/actions/workflows/release.yml/badge.svg" alt="Release status" />
   </a>
-  <a href="https://github.com/QingShuqs/ai-wrong-notebook/releases/latest">
-    <img src="https://img.shields.io/github/v/release/QingShuqs/ai-wrong-notebook?display_name=tag&sort=semver" alt="Latest release" />
+  <a href="https://github.com/QingShuqs/cuotiben/releases/latest">
+    <img src="https://img.shields.io/github/v/release/QingShuqs/cuotiben?display_name=tag&sort=semver" alt="Latest release" />
   </a>
   <img src="https://img.shields.io/badge/platform-Android-3ddc84?logo=android&logoColor=white" alt="Android" />
   <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white" alt="Flutter" />
@@ -160,11 +160,11 @@ flutter test
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=QingShuqs%2Fai-wrong-notebook&type=date&legend=bottom-right">
+<a href="https://www.star-history.com/?repos=QingShuqs%2Fcuotiben&type=date&legend=bottom-right">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=QingShuqs/ai-wrong-notebook&type=date&theme=dark&legend=bottom-right&sealed_token=2lVYUUSKE8Xg32kBXKLor7LPPEricQqczyw-61c4TjLwI8lSK_eOk3jD3MovEhuEyaOv9ZBIaBDZ4X0hXwNB2UXtGtPHBEm8mYBD6xHGCIS7kpQPTB8IP0WvStcKiTnEEVL1PdpOZruKI84VrOxGmXsb8LVwYgmLeP9E6x6kqj8WD6AI7fd2OBc2BAjW" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=QingShuqs/ai-wrong-notebook&type=date&legend=bottom-right&sealed_token=2lVYUUSKE8Xg32kBXKLor7LPPEricQqczyw-61c4TjLwI8lSK_eOk3jD3MovEhuEyaOv9ZBIaBDZ4X0hXwNB2UXtGtPHBEm8mYBD6xHGCIS7kpQPTB8IP0WvStcKiTnEEVL1PdpOZruKI84VrOxGmXsb8LVwYgmLeP9E6x6kqj8WD6AI7fd2OBc2BAjW" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=QingShuqs/ai-wrong-notebook&type=date&legend=bottom-right&sealed_token=2lVYUUSKE8Xg32kBXKLor7LPPEricQqczyw-61c4TjLwI8lSK_eOk3jD3MovEhuEyaOv9ZBIaBDZ4X0hXwNB2UXtGtPHBEm8mYBD6xHGCIS7kpQPTB8IP0WvStcKiTnEEVL1PdpOZruKI84VrOxGmXsb8LVwYgmLeP9E6x6kqj8WD6AI7fd2OBc2BAjW" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=QingShuqs/cuotiben&type=date&theme=dark&legend=bottom-right&sealed_token=2lVYUUSKE8Xg32kBXKLor7LPPEricQqczyw-61c4TjLwI8lSK_eOk3jD3MovEhuEyaOv9ZBIaBDZ4X0hXwNB2UXtGtPHBEm8mYBD6xHGCIS7kpQPTB8IP0WvStcKiTnEEVL1PdpOZruKI84VrOxGmXsb8LVwYgmLeP9E6x6kqj8WD6AI7fd2OBc2BAjW" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=QingShuqs/cuotiben&type=date&legend=bottom-right&sealed_token=2lVYUUSKE8Xg32kBXKLor7LPPEricQqczyw-61c4TjLwI8lSK_eOk3jD3MovEhuEyaOv9ZBIaBDZ4X0hXwNB2UXtGtPHBEm8mYBD6xHGCIS7kpQPTB8IP0WvStcKiTnEEVL1PdpOZruKI84VrOxGmXsb8LVwYgmLeP9E6x6kqj8WD6AI7fd2OBc2BAjW" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=QingShuqs/cuotiben&type=date&legend=bottom-right&sealed_token=2lVYUUSKE8Xg32kBXKLor7LPPEricQqczyw-61c4TjLwI8lSK_eOk3jD3MovEhuEyaOv9ZBIaBDZ4X0hXwNB2UXtGtPHBEm8mYBD6xHGCIS7kpQPTB8IP0WvStcKiTnEEVL1PdpOZruKI84VrOxGmXsb8LVwYgmLeP9E6x6kqj8WD6AI7fd2OBc2BAjW" />
  </picture>
 </a>
 
