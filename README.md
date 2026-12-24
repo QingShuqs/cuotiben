@@ -62,7 +62,7 @@
     <td width="50%" align="center">
       <img width="100%" alt="错题详情截图" src="docs/screenshots/question-detail.png" />
       <br/>
-      <b>错题详情</b><br/><sub>科目、标签、题面与标准答案</sub>
+      <b>错题详情</b><br/><sub>题面与标准答案对照</sub>
     </td>
   </tr>
   <tr>
