@@ -48,7 +48,7 @@ flutter_launcher_icons:
   android: true
   ios: true
   image_path: "assets/icon/app_icon.png"
-  adaptive_icon_background: "#6366F1"
+  adaptive_icon_background: "#6148E2"
   adaptive_icon_foreground: "assets/icon/app_icon_foreground.png"
 
 # sqlite3 的原生库默认从 GitHub Releases 下载，本机直连超时，
