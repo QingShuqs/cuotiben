@@ -170,7 +170,9 @@ flutter test
 
 ## 致谢
 
-本项目基于 [tjunsh/ai-wrong-notebook](https://github.com/tjunsh/ai-wrong-notebook)（MIT License）继续开发，感谢原作者的开源工作。原项目的赞赏入口见 [爱发电](https://afdian.com/a/tjunsh)。
+本项目最初基于 [tjunsh/ai-wrong-notebook](https://github.com/tjunsh/ai-wrong-notebook)（MIT License）起步，感谢原作者的开源工作。原项目的赞赏入口见 [爱发电](https://afdian.com/a/tjunsh)。
+
+原项目 v1.0.5 已实现拍照录题、AI 视觉分析、多题拆分、失败重试、AI 追问、举一反三、间隔复习等核心流程。自 v1.0.6 起，本项目在其基础上做了大幅重构与扩展：重做整套界面（Cupertino 风格、宽屏分栏目录树、统一组件与设计令牌），新增内置裁剪器、图像增强 / 去手写、手动擦除、答案拍照与模糊查看、PDF 模板导出、手动复习记录、随机自测、AI 总开关、数据备份与恢复等；截至 v3.0.1，`lib/` 由 96 个文件、约 2.96 万行增长到 129 个文件、约 4.43 万行，自 v1.0.5 起全仓库累计改动 131 个文件（+23,020 / −3,885 行）。
 
 ## License
 
