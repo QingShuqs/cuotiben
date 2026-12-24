@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<link rel="stylesheet" href="katex.min.css">
+<style>
+*{font-family:'KaTeX_Main',serif}
+body{margin:0;padding:8px;overflow:hidden;background:transparent}
+.katex{font-size:1.1em}
+</style>
+</head>
+<body>
+<span id="formula"></span>
+<script src="katex.min.js"></script>
+<script>
+var formula='FORMULA_PLACEHOLDER';
+var displayMode='DISPLAY_MODE';
+try {
+  katex.render(formula, document.getElementById('formula'), {
+    throwOnError: true,
+    strict: false,
+    trust: true,
+    displayMode: displayMode === 'true'
+  });
+} catch(e) {
+  // 渲染失败就显示纯文本公式，不显示 KaTeX 的红色报错
+  document.getElementById('formula').textContent = formula;
+}
+var h = document.body.scrollHeight;
+window.HeightChannel.postMessage(h.toString());
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+# Worktrees
+.worktrees/
+
+# Claude Code local settings (machine-specific)
+.claude/settings.local.json
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+*.iml
+.metadata
+pubspec.lock
+
+# IDE
+.idea/
+*.swp
+.DS_Store
+
+# 构建产物（APK 等大文件不入库，需要时重新构建）
+outputs/
+*.apk
+*.aab
+
+# Local tooling and transient diagnostics
+.vercel/
+codex-patches/
+flutter_*.log
+
+# 本地交接文档（含本机路径/设备信息，不公开）
+HANDOFF.md
