@@ -1,15 +1,7 @@
-<table>
-  <tr>
-    <td width="132" valign="middle">
-      <img src="docs/assets/logo-rounded.png" width="112" alt="错题本应用图标" />
-    </td>
-    <td valign="middle">
-      <h1>错题本</h1>
-      <p><b>拍照录题 · 整理分类 · 复习自测 · 导出 PDF 重刷</b></p>
-      <p><sub>本地优先的 Flutter 错题管理应用 · Android 手机 / 平板</sub></p>
-    </td>
-  </tr>
-</table>
+<h1 align="center">
+  <img src="docs/assets/logo-rounded.png" width="36" height="36" align="absmiddle" alt="错题本应用图标" />
+  &nbsp;错题本
+</h1>
 
 <p align="center">
   <a href="https://github.com/QingShuqs/cuotiben/releases/latest">
