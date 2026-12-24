@@ -157,18 +157,27 @@ flutter test
 
 
 ## APP 截图
+
 <table>
   <tr>
-    <td width="50%"><img width="100%" alt="首页截图" src="docs/screenshots/home.png" /></td>
-    <td width="50%"><img width="100%" alt="拍照录题截图" src="docs/screenshots/capture.png" /></td>
+    <td width="50%" align="center"><img width="100%" alt="首页截图" src="docs/screenshots/home.png" /><br/><sub>首页：今日复习进度与最近新增</sub></td>
+    <td width="50%" align="center"><img width="100%" alt="拍照录题截图" src="docs/screenshots/capture.png" /><br/><sub>拍照录题：拍照 / 相册两种录入方式</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img width="100%" alt="错题本截图" src="docs/screenshots/notebook.png" /></td>
-    <td width="50%"><img width="100%" alt="错题详情截图" src="docs/screenshots/question-detail.png" /></td>
+    <td width="50%" align="center"><img width="100%" alt="错题本截图" src="docs/screenshots/notebook.png" /><br/><sub>错题本：宽屏双栏目录树与题目列表</sub></td>
+    <td width="50%" align="center"><img width="100%" alt="错题详情截图" src="docs/screenshots/question-detail.png" /><br/><sub>错题详情：科目、标签、题面与标准答案</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img width="100%" alt="每日复习截图" src="docs/screenshots/review.png" /></td>
-    <td width="50%"><img width="100%" alt="设置截图" src="docs/screenshots/settings.png" /></td>
+    <td width="50%" align="center"><img width="100%" alt="每日复习截图" src="docs/screenshots/review.png" /><br/><sub>每日复习：题面 + 模糊答案 + 三档掌握度</sub></td>
+    <td width="50%" align="center"><img width="100%" alt="随机自测截图" src="docs/screenshots/quiz.png" /><br/><sub>随机自测：随机抽题，点击查看答案</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img width="100%" alt="分类管理截图" src="docs/screenshots/category-management.png" /><br/><sub>分类管理：科目 → 文件夹 → 子文件夹</sub></td>
+    <td width="50%" align="center"><img width="100%" alt="数据管理截图" src="docs/screenshots/data-management.png" /><br/><sub>数据管理：自动备份、导入导出与存储占用</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img width="100%" alt="设置截图" src="docs/screenshots/settings.png" /><br/><sub>设置：外观主题、复习提醒、AI 服务与内容管理</sub></td>
+    <td width="50%"></td>
   </tr>
 </table>
 
