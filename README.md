@@ -145,12 +145,16 @@ flutter test
 ## APP 截图
 <table>
   <tr>
-    <td width="50%"><img width="100%" alt="首页截图" src="https://github.com/user-attachments/assets/e2e6fdd6-4ed8-42c9-b69c-57eaa30d2faa" /></td>
-    <td width="50%"><img width="100%" alt="AI 服务配置截图" src="https://github.com/user-attachments/assets/6c4b6d0d-5d11-4d08-86eb-969013aa18c2" /></td>
+    <td width="50%"><img width="100%" alt="首页截图" src="docs/screenshots/home.png" /></td>
+    <td width="50%"><img width="100%" alt="拍照录题截图" src="docs/screenshots/capture.png" /></td>
   </tr>
   <tr>
-    <td width="50%"><img width="100%" alt="错题分析截图" src="https://github.com/user-attachments/assets/68a6c5ce-32dc-428d-af4f-b48f98d5eafc" /></td>
-    <td width="50%"><img width="100%" alt="练习复习截图" src="https://github.com/user-attachments/assets/3f31dd6d-cd96-4bcf-934a-e183b937b0f5" /></td>
+    <td width="50%"><img width="100%" alt="错题本截图" src="docs/screenshots/notebook.png" /></td>
+    <td width="50%"><img width="100%" alt="错题详情截图" src="docs/screenshots/question-detail.png" /></td>
+  </tr>
+  <tr>
+    <td width="50%"><img width="100%" alt="每日复习截图" src="docs/screenshots/review.png" /></td>
+    <td width="50%"><img width="100%" alt="设置截图" src="docs/screenshots/settings.png" /></td>
   </tr>
 </table>
 
