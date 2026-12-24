@@ -6,6 +6,7 @@ import 'package:go_router/go_router.dart';
 import 'package:smart_wrong_notebook/src/app/providers.dart';
 import 'package:smart_wrong_notebook/src/app/theme/app_style.dart';
 import 'package:smart_wrong_notebook/src/shared/widgets/app_surface.dart';
+import 'package:smart_wrong_notebook/src/shared/widgets/app_logo.dart';
 import 'package:smart_wrong_notebook/src/shared/widgets/responsive_center.dart';
 
 class SettingsScreen extends ConsumerWidget {
@@ -227,12 +228,19 @@ class SettingsScreen extends ConsumerWidget {
                   ),
                 ),
                 const SizedBox(height: 10),
-                Text(
-                  'AI 错题本 · v${AppMeta.version}',
-                  style: TextStyle(
-                    fontSize: 12,
-                    color: context.secondaryText.withValues(alpha: 0.8),
-                  ),
+                Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: <Widget>[
+                    const AppLogo(size: 18, radius: 5),
+                    const SizedBox(width: 6),
+                    Text(
+                      'AI 错题本 · v${AppMeta.version}',
+                      style: TextStyle(
+                        fontSize: 12,
+                        color: context.secondaryText.withValues(alpha: 0.8),
+                      ),
+                    ),
+                  ],
                 ),
               ],
             ),

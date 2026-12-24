@@ -13,6 +13,7 @@ import 'package:smart_wrong_notebook/src/domain/models/review_log.dart';
 import 'package:smart_wrong_notebook/src/features/capture/presentation/capture_entry_sheet.dart';
 import 'package:smart_wrong_notebook/src/features/home/presentation/background_analysis_section.dart';
 import 'package:smart_wrong_notebook/src/features/home/presentation/stats_extra_section.dart';
+import 'package:smart_wrong_notebook/src/shared/widgets/app_logo.dart';
 import 'package:smart_wrong_notebook/src/shared/widgets/apple_action_sheet.dart';
 import 'package:smart_wrong_notebook/src/shared/widgets/app_surface.dart';
 import 'package:smart_wrong_notebook/src/shared/widgets/question_card.dart';
@@ -86,23 +87,7 @@ class HomeScreen extends ConsumerWidget {
                     ],
                   ),
                 ),
-                Container(
-                  width: 44,
-                  height: 44,
-                  decoration: BoxDecoration(
-                    gradient: context.brandGradient,
-                    shape: BoxShape.circle,
-                    boxShadow: <BoxShadow>[
-                      BoxShadow(
-                        color: AppPalette.brand.withValues(alpha: 0.28),
-                        blurRadius: 14,
-                        offset: const Offset(0, 6),
-                      ),
-                    ],
-                  ),
-                  child: const Icon(CupertinoIcons.book_fill,
-                      size: 20, color: Colors.white),
-                ),
+                const AppLogo(size: 46, shadow: true),
               ],
             ),
             const SizedBox(height: 18),

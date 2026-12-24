@@ -64,3 +64,4 @@ flutter:
     - assets/fonts/
     - assets/katex/
     - assets/katex/fonts/
+    - assets/icon/app_icon.png

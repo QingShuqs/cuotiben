@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:smart_wrong_notebook/src/app/providers.dart';
+import 'package:smart_wrong_notebook/src/shared/widgets/app_logo.dart';
 
 class OnboardingScreen extends ConsumerStatefulWidget {
   const OnboardingScreen({super.key});
@@ -160,29 +161,31 @@ class _OnboardPage extends StatelessWidget {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: <Widget>[
-          Container(
-            width: 120,
-            height: 120,
-            decoration: BoxDecoration(
-              color: isDark ? color.withValues(alpha: 0.16) : bg,
-              borderRadius: BorderRadius.circular(60),
-            ),
-            child: Icon(icon, size: 56, color: color),
-          ),
-          const SizedBox(height: 40),
+          const AppLogo(size: 96, radius: 26, shadow: true),
+          const SizedBox(height: 22),
           Text(
-            'AI错题本',
+            'AI 错题本',
             style: Theme.of(context)
                 .textTheme
                 .headlineSmall
                 ?.copyWith(fontWeight: FontWeight.bold),
           ),
-          const SizedBox(height: 12),
+          const SizedBox(height: 10),
           Text(
             '拍照录题，AI 分析，举一反三',
             style: TextStyle(fontSize: 14, color: colorScheme.onSurfaceVariant),
           ),
-          const SizedBox(height: 48),
+          const SizedBox(height: 30),
+          Container(
+            width: 64,
+            height: 64,
+            decoration: BoxDecoration(
+              color: isDark ? color.withValues(alpha: 0.16) : bg,
+              borderRadius: BorderRadius.circular(32),
+            ),
+            child: Icon(icon, size: 30, color: color),
+          ),
+          const SizedBox(height: 14),
           Text(title,
               style: TextStyle(
                   fontSize: 20, fontWeight: FontWeight.w600, color: color)),
