@@ -1,8 +1,14 @@
-<p align="center">
-  <img src="assets/icon/app_icon.png" width="132" alt="错题本应用图标" />
-</p>
-
-<h1 align="center">错题本</h1>
+<table>
+  <tr>
+    <td width="124" align="center" valign="middle">
+      <img src="docs/assets/logo-rounded.png" width="108" alt="错题本应用图标" />
+    </td>
+    <td valign="middle">
+      <h1>错题本</h1>
+      <p>拍照录题 · 整理分类 · 复习自测 · 导出 PDF 重刷</p>
+    </td>
+  </tr>
+</table>
 
 一款本地优先的 Flutter 错题管理应用，专注把日常错题真正用起来：**拍照录入 → 整理分类 → 复习自测 → 导出 PDF 重刷**。错题图片、复习记录与配置均保存在本机，适配 Android 手机与平板（宽屏双栏）。
 
